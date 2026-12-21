@@ -180,8 +180,10 @@ header nav .lang button[aria-pressed=true]{background:#fff;color:#204ab0;box-sha
 #reader>.termsSheet p{margin:7px 0}
 .termsSheet .payGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:12px}
 .termsSheet .payGrid div{border-radius:10px;padding:12px 14px;background:#eff4fc;font-size:14px}
-.termsSheet .payGrid b{display:block;color:#173e81;font-size:23px;line-height:1.25;margin-bottom:4px}
-.termsSheet strong{color:#172b49}
+.termsSheet .payGrid b{display:block;font-size:23px;line-height:1.25;margin-bottom:4px}
+#modal #modtitle,#modal #reader .termsSheet :is(h2,h3,strong,b){
+ color:var(--ink);-webkit-text-fill-color:currentColor
+}
 @media(max-width:490px){.termsSheet .payGrid div{padding:10px;font-size:13px}}
 
 header .brand .wordmark + .project{border-left:1px solid #d5dce7;padding-left:19px}
