@@ -69,7 +69,7 @@ function focusRef(r){
  z=Math.min(1.17,(vp.clientWidth-46)/w,(vp.clientHeight-(mobile()?185:104))/h);x=vp.clientWidth/2-(u+n.x*dx+w/2)*z;y=(vp.clientHeight-(mobile()?132:60))/2-(v+n.y*dy+h/2)*z;transform()
 }
 function togglePanel(show=side.hidden,adjust=true){side.hidden=!show;$('toggle').setAttribute('aria-expanded',String(show));if(adjust&&!mobile()){if(target)focusRef(target);else arrange(idx)}}
-let mode=3,restoreAt=0;
+let mode=0,restoreAt=0;
 const sets=[decisions,questions,costs,stages],prefix=['d','q','h','m'],groups=[
  ['Subscription and payments','Catalog and Moments','Relationships and memory','Media and chat formats','Safety and operations'],
  ['Characters and content','Emotions and relationships','Avatar · future scope','Ownership and acceptance','Subscription value and payments'],
@@ -308,7 +308,7 @@ function focusRef(r){
  z=Math.min(1.17,(vp.clientWidth-46)/w,(vp.clientHeight-(mobile()?185:104))/h);x=vp.clientWidth/2-(u+n.x*dx+w/2)*z;y=(vp.clientHeight-(mobile()?132:60))/2-(v+n.y*dy+h/2)*z;transform()
 }
 function togglePanel(show=side.hidden,adjust=true){side.hidden=!show;$('toggle').setAttribute('aria-expanded',String(show));if(adjust&&!mobile()){if(target)focusRef(target);else arrange(idx)}}
-let mode=3,restoreAt=0;
+let mode=0,restoreAt=0;
 const sets=[decisions,questions,costs,stages],prefix=['d','q','h','m'],groups=[
  ['Підписка та платежі','Каталог і «Моменти»','Стосунки та пам’ять','Медіа й формати чату','Безпека й керування'],
  ['Персонажі та контент','Емоції й стосунки','Аватар · на майбутнє','Відповідальність і приймання','Цінність підписки та платежі'],
