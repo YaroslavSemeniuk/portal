@@ -131,7 +131,7 @@ html,body,#app>header,#app>header .brand,#app>header nav,#side .sidehead,#modal 
 :root{--w:clamp(410px,33vw,504px)}
 body{height:100vh;height:100dvh}
 .project{border:0;padding:0}
-#tabs{display:grid;grid-template-columns:auto auto auto auto;gap:2px;align-items:stretch}
+#tabs{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:2px;align-items:stretch}
 #tabs button{font-size:13px;padding:8px 3px;letter-spacing:-.2px;line-height:1.28}
 .lang{display:inline-flex;padding:3px;background:#eff3fa;border-radius:10px;gap:2px}
 header nav .lang button{font-size:12px;letter-spacing:.25px;padding:7px 10px;color:#536582;background:none}
@@ -159,7 +159,7 @@ header nav .lang button[aria-pressed=true]{background:#fff;color:#204ab0;box-sha
 @media(max-width:850px){#side{max-width:100%}.project{padding:0}header nav{gap:6px}}
 @media(max-width:600px){header nav .how,header .share{display:flex;align-items:center;justify-content:center;margin:0;height:36px;min-width:34px}header .share span{display:none}header nav .lang button{padding:7px 8px}.project b{max-width:none}.project small{font-size:10px}header nav .how{font-size:12px}}
 @media(max-width:460px){.sidehead{padding:11px 12px}header .project{padding:0}header nav .how{font-size:0;width:35px}header nav .how:before{content:"i";font-family:Georgia,serif;font-style:italic;font-size:18px;border-radius:50%;border:1.5px solid currentColor;line-height:18px;width:21px;height:21px}header nav{gap:5px}.stageCard summary{gap:7px;padding:12px 10px;font-size:14px}.stageId{padding:4px 6px}#tabs button{font-size:12px}}
-@media(max-width:375px){#tabs{grid-template-columns:1fr 1fr}header .project small{display:none}header .project b{font-size:13px}header .project b span{display:none}.stageCard summary{font-size:13px}.proposal .split{font-size:12px}header nav .lang button{padding:7px}}
+@media(max-width:375px){#tabs{grid-template-columns:auto auto auto}#tabs button{font-size:11.5px;overflow-wrap:anywhere}header .project small{display:none}header .project b{font-size:13px}header .project b span{display:none}.stageCard summary{font-size:13px}.proposal .split{font-size:12px}header nav .lang button{padding:7px}}
 @media(min-width:376px) and (max-width:460px){
  header nav .how{display:flex;font-size:11px;width:auto;padding:6px 7px;max-width:82px;line-height:1.1}
  header nav .how:before{display:none}
