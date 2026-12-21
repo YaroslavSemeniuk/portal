@@ -183,3 +183,26 @@ header nav .lang button[aria-pressed=true]{background:#fff;color:#204ab0;box-sha
 .termsSheet .payGrid b{display:block;color:#173e81;font-size:23px;line-height:1.25;margin-bottom:4px}
 .termsSheet strong{color:#172b49}
 @media(max-width:490px){.termsSheet .payGrid div{padding:10px;font-size:13px}}
+
+header .brand .wordmark + .project{border-left:1px solid #d5dce7;padding-left:19px}
+@media(max-width:800px){
+ header .brand{gap:10px}
+ header .brand .wordmark{width:90px}
+ header .brand .wordmark + .project{padding-left:10px}
+ header .brand .project small{white-space:normal;max-width:160px}
+ header nav .share span{display:none}
+}
+@media(max-width:640px){
+ header .brand .wordmark{width:74px}
+ header .brand .wordmark + .project small{display:none}
+ header .brand .wordmark + .project b{font-size:14px}
+ header .brand .wordmark + .project span{display:none}
+ header nav{flex:none;gap:5px}
+}
+@media(max-width:530px){
+ header .brand:has(.wordmark){display:grid;gap:4px;align-content:center;justify-items:start}
+ header .brand .wordmark{width:76px;display:block}
+ header .brand .wordmark + .project{border:0;padding:0}
+ header .brand .wordmark + .project b{font-size:12px;line-height:1.2;letter-spacing:0;color:#51617c}
+ header nav .lang button{padding:7px 7px}
+}
