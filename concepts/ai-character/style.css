@@ -64,3 +64,67 @@ header{padding:0 7px}.wordmark{width:70px}header .brand{gap:7px}.project{padding
 header nav button{padding:6px 4px;font-size:12px}header nav .share{padding:7px;margin-left:2px}
 }
 @media(max-width:348px){.wordmark{width:62px}.project small{font-size:9px}.project b{font-size:13px}}
+.budget{border-radius:16px;background:linear-gradient(125deg,#152546,#203867);color:white;padding:18px 19px;margin:6px -4px 0}
+.eyeline{font-size:11px;font-weight:700;letter-spacing:1.45px;color:#c3d5fd}
+.budgetSum{font-size:clamp(27px,2.4vw,34px);font-weight:700;line-height:1.2;letter-spacing:-1px;margin-top:6px;font-variant-numeric:tabular-nums}
+.budgetSum span{display:inline-block;font-size:14px;letter-spacing:0;font-weight:500;color:#cfdefa}
+.bar{height:6px;display:flex;gap:3px;overflow:hidden;border-radius:5px;margin:15px 0}
+.g0,.cost0{--role:#779dff}.g3,.cost3{--role:#44c9bb}.g4,.cost4{--role:#f5ba63}.g5,.cost5{--role:#bda7fd}
+.bar i{background:var(--role)}.budget p{font-size:14px;line-height:1.45;margin:0;color:#e3eaff}
+.whyBudget,.how{border:none;font:inherit;font-weight:600;background:transparent;padding:0;color:#203b77;cursor:pointer}
+.whyBudget{color:#fff;margin-top:13px;font-size:14px}.whyBudget span{margin-left:4px}.how{font-size:14px;background:#edf2ff;border-radius:10px;padding:10px 13px}
+#list>.costGroup>summary{padding:15px 17px 15px 18px;font-size:15px;line-height:1.35;gap:10px}
+.costGroup>summary:after{order:-1;border-radius:3px;background:var(--role,#d6dfea);width:9px;height:9px;content:"";flex:none}
+.costGroup>summary:before{margin:0;order:2;flex:none}
+#list>.costGroup>summary small{white-space:nowrap;color:#203450;font-variant-numeric:tabular-nums;font-size:14px}
+.extraNote{font-size:14px;line-height:1.45;color:#536582;padding:14px 20px 0}
+@media(max-width:500px){.how{font-size:12px;padding:8px}#list>.costGroup>summary{font-size:14px;padding:14px;gap:8px}#list>.costGroup>summary small{font-size:13px}.budget{padding:15px}.budget p{font-size:13px}}
+button.whyBudget:hover{color:#fff;background:transparent;text-decoration:underline}
+@media(max-width:385px){header .how{display:none}.project small{white-space:normal}}
+#modal{color-scheme:light;background:#fff}
+#modal>.modtop,#modal>#reader{background:#fff}
+
+
+.audit-open{display:flex;align-items:center;gap:10px;flex:1;min-height:44px;padding:10px 14px;background:#eaf1ff;border:1px solid #c5d7fc;color:#1946ac;font-size:16px;letter-spacing:-.2px;border-radius:10px}.audit-open:hover,.audit-open:focus-visible{background:#dbe8ff;color:#103884;border-color:#8aacfa}.audit-open svg:last-child{margin-left:auto}.sidehead .line{gap:8px}.sidehead .line .close{min-width:34px;min-height:40px}#toggle svg{margin-right:5px}#tabs button{min-height:36px}@media(max-width:360px){#tabs button{padding:6px 2px;font-size:13px}}@media(max-width:640px){.project b{max-width:calc(100vw - 195px)}}
+
+html,body,body>header,body>header .brand,body>header nav,#side .sidehead,#modal .modtop{background-color:#fff;color:#1b293f;color-scheme:light}
+body>header .wordmark{background:#fff;filter:none}
+body>header .project b{color:#1b293f}
+#list .outsideLabel{padding:20px 18px 14px;border-top:7px solid #eef0f3;color:#525c68;background:#f8f9fa;font-size:13px;line-height:1.45}
+.outsideLabel strong{display:block;font-size:15px;margin-bottom:3px;color:#424a55}
+#list>.deferred,#list>.deferred>summary,#list>.deferred[open]>summary{background:#f6f7f8;color:#535c68;border-color:#dfe2e6}
+#list>.deferred>summary small,#list .deferred .extraNote{color:#5f6974}
+#list .deferred{--role:#979fa9}
+#list .deferred>summary:hover{background:#ebedf0}
+#list .laterItem{color:#4b5663;border:1px solid #dde1e6;background:#fafbfc;border-radius:12px;margin:10px 12px;padding:0;overflow:hidden}
+#list .laterItem.active{border-color:#858e99}
+#list .laterItem details{border:0}
+#list .laterItem summary{padding:14px;display:grid;grid-template-columns:minmax(0,1fr) max-content 10px;gap:10px;font-size:15px;line-height:1.35;color:#4c5662}
+#list .laterItem summary:before{grid-column:3;grid-row:1;border-color:#737e8b;transform:rotate(-45deg);margin:0}
+#list .laterItem details[open]>summary:before{transform:rotate(45deg)}
+#list .laterItem summary:hover{background:#eceff2}
+.laterHours{font-size:14px;font-weight:650;color:#535c68;white-space:nowrap;letter-spacing:-.3px}
+.laterBody{padding:0 14px 14px;font-size:14px;line-height:1.5}
+.laterBody dl{background:#eff1f4;margin:0 0 11px;padding:6px 12px;border-radius:9px}
+.laterBody dl>div{display:flex;gap:8px;justify-content:space-between;font-size:14px;padding:6px 0}
+.laterBody dl>div+div{border-top:1px solid #dce0e5}
+.laterBody dd{margin:0;white-space:nowrap;font-weight:600}
+.laterBody small{display:block;line-height:1.5;font-size:13px;color:#606975}
+.laterBody .bundle{padding:10px 12px;border-left:3px solid #aeb5bf;background:#eff1f3;font-size:13px}
+#list .laterBody a,#reader a.laterTag{background:#edf0f3;color:#505966;border:1px solid #d9dee4;font-size:13px;line-height:1.4;text-decoration:none;border-radius:8px;display:inline-block;padding:7px 10px}
+#list .laterBody a:hover,#reader a.laterTag:hover,#list .laterBody a.active{color:#303a46;background:#dfe3e9}
+#list .laterBody .refs{padding-top:12px}
+@media(max-width:390px){#list .laterItem summary{padding:13px 11px;gap:7px;font-size:14px}.laterHours{font-size:13px}.laterBody{padding:0 11px 12px}}
+
+
+#list .workCalc{background:#f5f7fb;border:1px solid #e4eaf3;border-radius:10px;margin:10px 0 8px}
+#list .workCalc>summary{padding:10px 11px;gap:8px;color:#345389;font-size:14px;font-weight:600;line-height:1.35}
+#list .workCalc>summary:before{transform:rotate(-45deg);flex-shrink:0}
+#list .workCalc[open]>summary:before{transform:rotate(45deg)}
+#list .workCalc dl{margin:0 12px 5px}
+#list .workCalc dl>div{display:flex;align-items:baseline;justify-content:space-between;gap:9px;border-top:1px solid #dfe6ef;padding:8px 0;line-height:1.42;font-size:14px}
+#list .workCalc dd{margin:0;white-space:nowrap;font-weight:600;font-variant-numeric:tabular-nums;color:#243f70}
+@media(max-width:380px){#list .workCalc dl>div,#list .workCalc>summary{font-size:13px}}
+
+@media (max-width:600px){header nav .how{display:none}header nav .share{height:38px;min-width:38px;justify-content:center}}
+@media (max-width:490px){header nav .share span{display:none}}
