@@ -173,3 +173,13 @@ header nav .lang button[aria-pressed=true]{background:#fff;color:#204ab0;box-sha
 #app{display:contents}#app>header{background:white;color:var(--ink)}.preview{overflow:auto;padding:16px;max-width:740px;margin:auto}.preview summary{display:block}.preview details{padding:4px}.preview .budget{margin:0}.preview summary:before{display:none}.preview h1{font-size:22px}.preview small{display:block}.preview .budget p{margin:8px 0}.preview .budgetSum{color:white}
 /* The sticky title already separates the first section from the toolbar. */
 #reader > h2:first-child{margin-top:8px;padding-top:0;border-top:0}
+
+#reader>.termsSheet {margin:8px 0 0;font-size:15px;line-height:1.55;color:#243853}
+#reader>.termsSheet h2{margin:0 0 10px;border:0;padding:0;line-height:1.28;font-size:19px}
+#reader>.termsSheet section+section{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+#reader>.termsSheet p{margin:7px 0}
+.termsSheet .payGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:12px}
+.termsSheet .payGrid div{border-radius:10px;padding:12px 14px;background:#eff4fc;font-size:14px}
+.termsSheet .payGrid b{display:block;color:#173e81;font-size:23px;line-height:1.25;margin-bottom:4px}
+.termsSheet strong{color:#172b49}
+@media(max-width:490px){.termsSheet .payGrid div{padding:10px;font-size:13px}}
